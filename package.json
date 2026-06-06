@@ -1,0 +1,20 @@
+{
+  "name": "dio-shopee-cart-nodejs",
+  "version": "1.0.0",
+  "description": "Projeto de carrinho de compras inspirado na Shopee, desenvolvido com Node.js durante o curso da DIO.",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "nodejs",
+    "javascript",
+    "dio",
+    "shopping-cart",
+    "shopee",
+    "es-modules"
+  ],
+  "author": "Jhonatan Fernandes Santana",
+  "license": "ISC"
+}
